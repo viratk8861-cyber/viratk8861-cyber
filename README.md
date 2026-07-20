@@ -1,188 +1,194 @@
 <div align="center">
 
-# 👋 Hi, I'm Virat
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000428,30:004e92,60:00C9FF,100:92FE9D&text=VIRAT&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20Researcher%20%7C%20AI%20Developer%20%7C%20Flutter%20Developer&descAlignY=58"/>
 
-### 🚀 Cybersecurity Enthusiast | AI Developer | Flutter Developer
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Cybersecurity+Researcher;Ethical+Hacker;OSINT+Developer;AI+%26+Machine+Learning+Developer;Flutter+Developer;Open+Source+Contributor;Always+Learning+Something+New"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Researcher;AI+%26+Machine+Learning+Developer;Flutter+%26+Firebase+Developer;Open+Source+Contributor;Always+Learning+New+Things" />
+<img src="https://komarev.com/ghpvc/?username=viratk8861-cyber&style=for-the-badge&color=0e75b6"/>
 
-<img src="https://komarev.com/ghpvc/?username=viratk8861-cyber&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/viratk8861-cyber?style=for-the-badge&logo=github&label=Followers"/>
+
+<img src="https://img.shields.io/github/stars/viratk8861-cyber?style=for-the-badge&logo=github&label=Stars"/>
 
 </div>
 
+<p align="center">
+
+<img width="850" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif"/>
+
+</p>
+
+# 💻 About Me
+
+<img align="right" width="320" src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif"/>
+
+```yaml
+Name: Virat
+Location: India 🇮🇳
+Role: Software Developer
+Specialization:
+  - Cybersecurity
+  - AI & Machine Learning
+  - Flutter
+  - Firebase
+
+Currently Learning:
+  - Malware Analysis
+  - Reverse Engineering
+  - Digital Forensics
+  - Cloud Security
+  - Advanced Penetration Testing
+
+Hobbies:
+  - Coding
+  - Open Source
+  - Research
+  - Building AI Apps
+
+
 ---
 
-# 💫 About Me
+```
 
-I'm a passionate **Cybersecurity Enthusiast** and **Software Developer** focused on building secure, scalable, and AI-powered applications.
+# 📌 PART 4 — Tech Stack
 
-💻 I love working on
-
-- 🔐 Cybersecurity & OSINT
-- 🤖 Artificial Intelligence
-- 📱 Flutter Applications
-- ☁ Firebase Backend
-- 🌐 Web Development
-
-Currently exploring
-
-- Penetration Testing
-- Malware Analysis
-- Digital Forensics
-- AI Security
-- Cloud Security
-
----
-
+```md```
 # 🚀 Tech Stack
 
 <div align="center">
 
-### Programming Languages
+## Languages
 
-<img src="https://skillicons.dev/icons?i=python,dart,java,cpp,c,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,java,dart,cpp,c,js,html,css"/>
 
-### Frameworks & Libraries
+## Mobile
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,nodejs,bootstrap" />
+<img src="https://skillicons.dev/icons?i=flutter,firebase,supabase"/>
 
-### Databases
+## Backend
 
-<img src="https://skillicons.dev/icons?i=mysql,firebase,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb"/>
 
-### Tools
+## Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,androidstudio,figma,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux,postman,figma"/>
 
 </div>
 
----
+# 🔐 Cybersecurity
 
-# 🔥 Featured Projects
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,bash,python"/>
+
+</div>
+
+✔ OSINT
+
+✔ Network Security
+
+✔ Ethical Hacking
+
+✔ Digital Forensics
+
+✔ Penetration Testing
+
+✔ Malware Analysis
+
+✔ AI Security
+
+✔ Security Automation
+
+# 🚀 Featured Projects
+
+<table>
+
+<tr>
+
+<td width="50%">
 
 ## 🎓 College ERP
 
-> Complete College Management System
+Complete College Management System
 
-✨ Features
+✔ Student Portal
 
-- Student Management
-- Attendance
-- Assignment Submission
-- Faculty Portal
-- Admin Dashboard
-- Firebase Authentication
-- Push Notifications
+✔ Faculty Portal
 
----
+✔ Attendance
+
+✔ Assignment Submission
+
+✔ Notifications
+
+✔ Admin Dashboard
+
+**Tech**
+
+Flutter
+
+Firebase
+
+REST API
+
+</td>
+
+<td width="50%">
 
 ## 🤖 AI Prediction Models
 
-Machine Learning projects built using
+Machine Learning Projects
 
-- Random Forest
-- Scikit-Learn
-- Pandas
-- Gradio
-- Hugging Face
+✔ Heart Disease
 
-Including
+✔ Student Placement
 
-- Student Placement Prediction
-- Heart Disease Prediction
-- Cricket Ranking Prediction
+✔ Cricket Prediction
 
----
+✔ Gradio
 
-## 🔐 Cybersecurity Projects
+✔ HuggingFace
 
-- OSINT Tools
-- Security Automation
-- Network Analysis
-- Vulnerability Assessment
-- Digital Investigation
+✔ Random Forest
 
----
+</td>
 
-# 📊 GitHub Analytics
+</tr>
 
-<div align="center">
+<tr>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=viratk8861-cyber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<td>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viratk8861-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
+## 🔐 OSINT Toolkit
 
-</div>
+Reconnaissance Tools
 
-<div align="center">
+Email Enumeration
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=viratk8861-cyber&theme=tokyonight&hide_border=true"/>
+Username Search
 
-</div>
+Metadata Extraction
 
----
+Automation Scripts
 
-# 📈 Contribution Graph
+</td>
 
-<div align="center">
+<td>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=viratk8861-cyber&theme=tokyo-night&hide_border=true"/>
+## 💰 Fine Management
 
-</div>
+Flutter
 
----
+Firebase
 
-# 🏆 GitHub Trophies
+Authentication
 
-<div align="center">
+Realtime Database
 
-<img src="https://github-profile-trophy.vercel.app/?username=viratk8861-cyber&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10"/>
+Admin Panel
 
-</div>
+</td>
 
----
+</tr>
 
-# 🌱 Currently Learning
-
-```text
-🔹 Advanced Penetration Testing
-🔹 OSINT Investigation
-🔹 Malware Analysis
-🔹 AI Security
-🔹 Flutter Clean Architecture
-🔹 Riverpod
-🔹 Backend Development
-🔹 Cloud Security
-```
-
----
-
-# 📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:virat.k8861@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/viratk8861-cyber">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# ⚡ Quote
-
-> "Security is not a product, it's a process."
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-If you like my work, don't forget to ⭐ my repositories.
-
-</div>
+</table>
