@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000428,30:004e92,60:00C9FF,100:92FE9D&text=VIRAT&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20Researcher%20%7C%20AI%20Developer%20%7C%20Flutter%20Developer&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000428,30:004e92,60:00C9FF,100:92FE9D&text=Kar Jigar&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20Researcher%20%7C%20AI%20Developer%20%7C%20Flutter%20Developer&descAlignY=58"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Cybersecurity+Researcher;Ethical+Hacker;OSINT+Developer;AI+%26+Machine+Learning+Developer;Flutter+Developer;Open+Source+Contributor;Always+Learning+Something+New"/>
 
