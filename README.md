@@ -23,7 +23,7 @@
 <img align="right" width="320" src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif"/>
 
 ```yaml
-Name: Virat
+Name: Jigar Kar
 Location: India 🇮🇳
 Role: Software Developer
 Specialization:
